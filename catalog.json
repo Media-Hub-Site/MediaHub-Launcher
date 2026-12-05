@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T05:48:58.383Z",
+  "updated_at": "2026-12-05T06:13:24.024Z",
   "org_name": "Media-Hub-Site",
   "sections": {
     "all": {
@@ -243,7 +243,7 @@
       "badge_en": "SECURITY",
       "category": "security",
       "is_hero": false,
-      "is_disabled": true,
+      "is_disabled": false,
       "visible": true
     },
     "pokebinder": {
