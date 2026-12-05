@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T06:13:24.024Z",
+  "updated_at": "2026-12-05T06:13:43.927Z",
   "org_name": "Media-Hub-Site",
   "sections": {
     "all": {
@@ -312,7 +312,7 @@
       "description_en": "Cleans and frees up space on your computer safely and efficiently",
       "badge_es": "LIMPIADOR",
       "badge_en": "CLEANER",
-      "category": "admin",
+      "category": "security",
       "repo": "Media-Hub-Site/PCleaner",
       "exe": "PCleaner.exe",
       "dir": "MediaHub-PCleaner",
