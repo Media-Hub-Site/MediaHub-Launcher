@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T06:17:06.309Z",
+  "updated_at": "2026-12-05T06:17:17.691Z",
   "org_name": "Media-Hub-Site",
   "sections": {
     "all": {
@@ -319,7 +319,7 @@
       "icon": "pcleaner.png",
       "visible": true,
       "is_disabled": false,
-      "is_hero": true
+      "is_hero": false
     },
     "cyberdeck": {
       "name_es": "Cubierta Cibernética",
